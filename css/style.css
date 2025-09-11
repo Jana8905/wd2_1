@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box    ;
+
+}
+@media(min-width768px){
+
+}
+.container{
+    margin-left: 50px;
+}
+.novak img{
+    border: 3px solid blue;
+    border-radius: 50%;
+}
+.Jan{
+    color: blue;
+
+}
+.Jannovak{
+    margin-left: 20px;
+}
+.novak {display: flex;
+    align-items: baseline;
+
+}
+.text{
+    font-size: 12px;
+}
+.dovednosti{
+    color: blue;
+    font-size: 20px;
+}
+.ramecky{
+    display: flex;
+    gap: 9px;
+}
+.ramecek{
+
+
+margin-top: 10px;
+    padding: 30px;
+    background-color: lightgray;
+    max-width: 20%;
+
+
+}
