@@ -1,48 +1,156 @@
-*{
+* {
     padding: 0;
     margin: 0;
-    box-sizing: border-box    ;
+    box-sizing: border-box;
 
 }
-@media(min-width768px){
+
+@media(min-width:768px) {
+    .novak {
+        display: flex;
+
+    }
 
 }
-.container{
-    margin-left: 50px;
+.novak{
+    text-align: center;
 }
-.novak img{
-    border: 3px solid blue;
-    border-radius: 50%;
-}
-.Jan{
-    color: blue;
+.Jannovak {
 
-}
-.Jannovak{
     margin-left: 20px;
 }
-.novak {display: flex;
-    align-items: baseline;
+
+
+.container {
+   margin: auto;
+   max-width: 900px;
+   padding: 20px;
+  
+    
+}
+
+@media(min-width:768px) {
+    .ahoj {
+        display: flex;
+        justify-content: start;
+        width: 90px;
+        height: 90px;
+
+
+    }
+}
+
+
+
+.ahoj {
+    text-align:center;
+   
+    border: 3px solid blue;
+    border-radius: 50%;
+    max-width: 30%;
+    height: auto;
 
 }
-.text{
+
+.Jan {
+    margin-top: 10px;
+    color: blue;
+
+}
+
+.text {
     font-size: 12px;
 }
-.dovednosti{
+
+.dovednosti {
     color: blue;
     font-size: 20px;
+    text-align: start;
+    margin-bottom: 15px;
+    margin-top: 15px;
 }
-.ramecky{
-    display: flex;
-    gap: 9px;
-}
-.ramecek{
 
 
-margin-top: 10px;
+
+@media(min-width:768px) {
+    .ramecek {
+        width: 300px;
+        display: flex;
+        justify-content: center;
+
+    }
+}
+
+.ramecek {
+
+    margin-top: 10px;
     padding: 30px;
-    background-color: lightgray;
-    max-width: 20%;
+    background-color: lightblue;
+    max-width: 100%;
+    text-align: center;
+    border-radius: 10px;
 
 
+}
+
+@media(min-width:768px) {
+    .kavarna {
+        max-width: 100%;
+    }
+}
+
+.kavarna {
+   
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.kava {
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+
+}
+
+.logo {
+    margin-bottom: 20px;
+    max-width: 200px;
+}
+
+@media(min-width:768px) {
+    .portfolia {
+
+        display: flex;
+
+    }
+}
+
+@media(min-width:768px) {
+    .ramecky {
+        display: flex;
+        gap: 20px;
+    }
+
+}
+
+
+
+.port {
+    margin-left: 10px;
+
+    border: 2px solid lightgrey;
+    border-radius: 10px;
+   padding: 20px;
+   max-width: 300px;
+
+}
+
+
+@media(min-width:768px) {
+    .port{
+        padding: 20px;
+        max-width: 400px;
+    }
 }
